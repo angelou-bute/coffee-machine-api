@@ -1,0 +1,70 @@
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\appsettings.json
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\CoffeeMachineApi.staticwebassets.endpoints.json
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\CoffeeMachineApi.exe
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\CoffeeMachineApi.deps.json
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\CoffeeMachineApi.runtimeconfig.json
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\CoffeeMachineApi.dll
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\CoffeeMachineApi.pdb
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.AssemblyInfo.cs
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\scopedcss\bundle\CoffeeMachineApi.styles.css
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMa.B6D3B091.Up2Date
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.dll
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\refint\CoffeeMachineApi.dll
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.pdb
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.genruntimeconfig.cache
+C:\Users\DELL\source\repos\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\ref\CoffeeMachineApi.dll
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\appsettings.json
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\CoffeeMachineApi.staticwebassets.endpoints.json
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\CoffeeMachineApi.exe
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\CoffeeMachineApi.deps.json
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\CoffeeMachineApi.runtimeconfig.json
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\CoffeeMachineApi.dll
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\CoffeeMachineApi.pdb
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.AssemblyInfo.cs
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\scopedcss\bundle\CoffeeMachineApi.styles.css
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMa.B6D3B091.Up2Date
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.dll
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\refint\CoffeeMachineApi.dll
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.pdb
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\CoffeeMachineApi.genruntimeconfig.cache
+C:\Users\DELL\source\repos\New folder\CoffeeMachineApi\CoffeeMachineApi\CoffeeMachineApi\obj\Debug\net8.0\ref\CoffeeMachineApi.dll
